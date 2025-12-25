@@ -1,0 +1,54 @@
+# Configuration Supabase locale
+# Copiez ce fichier vers supabase/config.toml après avoir exécuté 'supabase init'
+
+[project]
+# ID du projet Supabase (si lié à un projet cloud)
+# project_id = ""
+
+[auth]
+# Configuration de l'authentification
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://localhost:3000"]
+
+[auth.email]
+# Activer l'authentification par email
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
+
+[api]
+# Configuration de l'API
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+# Configuration de la base de données
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[studio]
+# Configuration du Studio (dashboard)
+enabled = true
+port = 54323
+
+[inbucket]
+# Configuration d'Inbucket (pour les emails de test)
+enabled = true
+port = 54324
+smtp_port = 54325
+pop3_port = 54326
+
+[storage]
+# Configuration du stockage
+enabled = true
+file_size_limit = "50MiB"
+
+[functions]
+# Configuration des Edge Functions
+enabled = true
+
